@@ -1,0 +1,47 @@
+{
+  "name": "FortStar Games",
+  "subtitle": "Games by FortStar",
+  "description": "Discover and download iOS games developed by FortStar.",
+  "iconURL": "https://raw.githubusercontent.com/FortStar77/FortStar-AltStore/main/turbo-zone-icon.png",
+  "featuredApps": [
+    "com.FortStar.TurboZoneCarRoyale"
+  ],
+  "apps": [
+    {
+      "name": "Turbo Zone: Car Royale",
+      "bundleIdentifier": "com.FortStar.TurboZoneCarRoyale",
+      "marketplaceID": "6793171393",
+      "developerName": "FortStar",
+      "subtitle": "Real-time multiplayer vehicle combat",
+      "localizedDescription": "Take control of armed vehicles and battle other players in real-time cross-platform multiplayer. Open Multiplayer, enter a nickname and select Quick Play to create or join a session. No account registration is required.",
+      "iconURL": "https://raw.githubusercontent.com/FortStar77/FortStar-AltStore/main/turbo-zone-icon.png",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1",
+          "buildVersion": "0",
+          "marketingVersion": "1.0",
+          "date": "2026-12-03",
+          "localizedDescription": "Initial release for AltStore PAL.",
+          "downloadURL": "https://github.com/FortStar77/FortStar-AltStore/releases/download/turbo-zone-v1.0/manifest.json",
+          "size": 141844114,
+          "minOSVersion": "15.0",
+          "assetURLs": {
+            "manifest": "https://github.com/FortStar77/FortStar-AltStore/releases/download/turbo-zone-v1.0/manifest.json",
+            "signature": "https://github.com/FortStar77/FortStar-AltStore/releases/download/turbo-zone-v1.0/signature",
+            "131891c8-92b8-391a-b663-746f442a7145": "https://github.com/FortStar77/FortStar-AltStore/releases/download/turbo-zone-v1.0/131891c8-92b8-391a-b663-746f442a7145.ipa",
+            "5d793c4b-5968-3844-b626-27f5ffe9d800": "https://github.com/FortStar77/FortStar-AltStore/releases/download/turbo-zone-v1.0/5d793c4b-5968-3844-b626-27f5ffe9d800.ipa",
+            "8c06fae0-2a72-3211-ba7c-afb96a7acbb2": "https://github.com/FortStar77/FortStar-AltStore/releases/download/turbo-zone-v1.0/8c06fae0-2a72-3211-ba7c-afb96a7acbb2.ipa",
+            "a227fa8a-e194-3ff2-b421-9cf0c3b63a54": "https://github.com/FortStar77/FortStar-AltStore/releases/download/turbo-zone-v1.0/a227fa8a-e194-3ff2-b421-9cf0c3b63a54.ipa",
+            "d867c5f1-e0fd-3334-a72b-8721fc192d5d": "https://github.com/FortStar77/FortStar-AltStore/releases/download/turbo-zone-v1.0/d867c5f1-e0fd-3334-a72b-8721fc192d5d.ipa",
+            "e67376a7-9f25-31d0-8058-c3ec937c77d0": "https://github.com/FortStar77/FortStar-AltStore/releases/download/turbo-zone-v1.0/e67376a7-9f25-31d0-8058-c3ec937c77d0.ipa",
+            "ea23f688-62b1-379e-bc91-f609e004f785": "https://github.com/FortStar77/FortStar-AltStore/releases/download/turbo-zone-v1.0/ea23f688-62b1-379e-bc91-f609e004f785.ipa",
+            "fb9cc215-b5b3-3841-a15e-5f1a3a02b466": "https://github.com/FortStar77/FortStar-AltStore/releases/download/turbo-zone-v1.0/fb9cc215-b5b3-3841-a15e-5f1a3a02b466.ipa"
+          }
+        }
+      ],
+      "appPermissions": {}
+    }
+  ],
+  "news": []
+}
