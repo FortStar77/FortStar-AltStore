@@ -1,5 +1,6 @@
 {
   "name": "FortStar Games",
+  "fediUsername": "fortstar",
   "subtitle": "Games by FortStar",
   "description": "Discover and download iOS games developed by FortStar.",
   "iconURL": "https://raw.githubusercontent.com/FortStar77/FortStar-AltStore/main/turbo-zone-icon.png",
